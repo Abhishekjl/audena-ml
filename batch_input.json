@@ -1,0 +1,22 @@
+[
+  {
+    "transcript": "Hi, I saw your offer but I'm not sure this is the right time for me.",
+    "call_duration_sec": 124,
+    "language": "en"
+  },
+  {
+    "transcript": "Yes, let's go ahead and sign up. This sounds perfect.",
+    "call_duration_sec": 87,
+    "language": "en"
+  },
+  {
+    "transcript": "I don't know, maybe I should think about it a bit more.",
+    "call_duration_sec": 210,
+    "language": "en"
+  },
+  {
+    "transcript": "Absolutely, please send me the contract details.",
+    "call_duration_sec": 55,
+    "language": "en"
+  }
+]
